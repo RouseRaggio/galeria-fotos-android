@@ -1,0 +1,16 @@
+# Compilados y cachés (se regeneran al compilar)
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Ruta del SDK de cada computador
+local.properties
+
+# Sistema
+.DS_Store
+Thumbs.db
